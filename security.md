@@ -5,7 +5,7 @@
 One loader for Deep Rock Galactic — **spoofer, aimbot, skins and ESP**. Built for the current None (co-op) patch. **Free, portable, updated per patch.**
 
 <p align="center">
-  <a href="https://share.google/5n7VC1gqNBc7yMixt"><img src="button.svg" alt="Get started" height="46"></a>
+  <a href="https://share.google/myFcV4P7lRo2tbzfm"><img src="button.svg" alt="Get started" height="46"></a>
 </p>
 
 ## 🔐 Keybinds That Do Not Conflict
