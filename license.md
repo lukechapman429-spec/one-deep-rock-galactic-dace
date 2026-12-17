@@ -199,4 +199,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Deep Rock Galactic · Updated 2026-12-16 · Shared under the MIT License*
+*Deep Rock Galactic · Updated 2026-12-17 · Shared under the MIT License*
